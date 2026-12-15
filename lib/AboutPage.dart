@@ -11,7 +11,8 @@ class AboutPage extends StatelessWidget {
       content: Center(
         child: Text(
           "ini adalah Halaman About Page",
-          style: TextStyle(fontSize: 24),
+          textAlign: TextAlign.center,
+          style: TextStyle(fontSize: 24, fontWeight: FontWeight.bold),
         ),
       ),
     );
